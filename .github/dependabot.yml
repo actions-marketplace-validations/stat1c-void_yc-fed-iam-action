@@ -3,19 +3,20 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: monthly
+      interval: weekly
     cooldown:
       default-days: 7
     groups:
       actions:
         update-types:
+          - major
           - minor
           - patch
 
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: monthly
+      interval: weekly
     cooldown:
       default-days: 7
       semver-major-days: 30
@@ -27,5 +28,6 @@ updates:
       npm-production:
         dependency-type: production
         update-types:
+          - major
           - minor
           - patch
